@@ -1,5 +1,8 @@
-{"name":"meet240
-","main":"src/index.js","compatibility_date":"2026-12-01",
-"assets":{"directory":"public"},
-"durable_objects":{"bindings":[{"name":"ROOMS","class_name":"Room"}]},
-"migrations":[{"tag":"v1","new_sqlite_classes":["Room"]}]}
+{
+  "name": "meet240",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "public" },
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }]
+}
